@@ -1,0 +1,1928 @@
+/*=========================================================
+    INVITACIÓN PREMIUM XV AÑOS
+    Parte 2.1
+=========================================================*/
+
+
+/*==========================
+        GOOGLE FONTS
+==========================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+
+/*==========================
+        VARIABLES
+==========================*/
+
+:root{
+
+    --azulClaro:#A7D8FF;
+    --azul:#6CB8F6;
+    --azulOscuro:#3E8ED0;
+
+    --blanco:#ffffff;
+
+    --glass:rgba(255,255,255,.18);
+
+    --glassBorder:rgba(255,255,255,.35);
+
+    --shadow:0 20px 50px rgba(0,0,0,.15);
+
+    --radius:25px;
+
+    --transition:.45s;
+
+}
+
+
+/*==========================
+            RESET
+==========================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    overflow-x:hidden;
+
+    font-family:'Poppins',sans-serif;
+
+    color:white;
+
+    background:#8dcdfb;
+
+}
+
+
+/*==========================
+    FONDO ANIMADO
+==========================*/
+
+body{
+
+    background:linear-gradient(
+        -45deg,
+        #d8efff,
+        #a8d9ff,
+        #7ec6ff,
+        #9fdcff,
+        #dff5ff
+    );
+
+    background-size:500% 500%;
+
+    animation:fondo 18s ease infinite;
+
+}
+
+
+@keyframes fondo{
+
+0%{
+
+background-position:0% 50%;
+
+}
+
+50%{
+
+background-position:100% 50%;
+
+}
+
+100%{
+
+background-position:0% 50%;
+
+}
+
+}
+
+
+/*==========================
+    EFECTO BOKEH
+==========================*/
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+top:0;
+
+left:0;
+
+pointer-events:none;
+
+background-image:
+
+radial-gradient(circle at 15% 20%,rgba(255,255,255,.45),transparent 15%),
+
+radial-gradient(circle at 80% 30%,rgba(255,255,255,.35),transparent 18%),
+
+radial-gradient(circle at 70% 80%,rgba(255,255,255,.30),transparent 20%),
+
+radial-gradient(circle at 25% 75%,rgba(255,255,255,.25),transparent 18%);
+
+filter:blur(25px);
+
+z-index:-3;
+
+}
+
+
+/*==========================
+    AURORA
+==========================*/
+
+body::after{
+
+content:"";
+
+position:fixed;
+
+width:160%;
+
+height:160%;
+
+left:-30%;
+
+top:-30%;
+
+background:
+
+radial-gradient(circle,#ffffff33,transparent 45%),
+
+radial-gradient(circle,#89cfff44,transparent 35%),
+
+radial-gradient(circle,#dff5ff66,transparent 40%);
+
+animation:aurora 22s linear infinite;
+
+pointer-events:none;
+
+z-index:-2;
+
+}
+
+
+@keyframes aurora{
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+
+/*==========================
+    SCROLLBAR
+==========================*/
+
+::-webkit-scrollbar{
+
+width:11px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#d7f0ff;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:linear-gradient(var(--azul),var(--azulOscuro));
+
+border-radius:30px;
+
+}
+
+
+/*==========================
+    TEXTO
+==========================*/
+
+h1{
+
+font-family:'Great Vibes',cursive;
+
+}
+
+h2,h3{
+
+font-family:'Cormorant Garamond',serif;
+
+}
+
+p{
+
+line-height:1.8;
+
+font-size:18px;
+
+}
+
+
+/*==========================
+    ENLACES
+==========================*/
+
+a{
+
+text-decoration:none;
+
+color:white;
+
+}
+
+
+/*==========================
+        HERO
+==========================*/
+
+.hero{
+
+width:100%;
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:30px;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+/*==========================
+    GLASSMORPHISM
+==========================*/
+
+.glass{
+
+width:700px;
+
+max-width:95%;
+
+padding:60px;
+
+border-radius:35px;
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(22px);
+
+-webkit-backdrop-filter:blur(22px);
+
+border:1px solid rgba(255,255,255,.35);
+
+box-shadow:
+
+0 25px 70px rgba(0,0,0,.18),
+
+inset 0 0 20px rgba(255,255,255,.18);
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+/* Brillo */
+
+.glass::before{
+
+content:"";
+
+position:absolute;
+
+top:-150%;
+
+left:-40%;
+
+width:60%;
+
+height:400%;
+
+background:rgba(255,255,255,.22);
+
+transform:rotate(25deg);
+
+animation:shine 8s infinite;
+
+}
+
+
+@keyframes shine{
+
+0%{
+
+left:-60%;
+
+}
+
+100%{
+
+left:170%;
+
+}
+
+}
+
+
+/*==========================
+        HERO TEXTO
+==========================*/
+
+.subtitle{
+
+letter-spacing:6px;
+
+font-size:20px;
+
+text-transform:uppercase;
+
+margin-bottom:20px;
+
+}
+
+
+.hero h1{
+
+font-size:95px;
+
+margin-bottom:5px;
+
+text-shadow:0 0 18px rgba(255,255,255,.5);
+
+}
+
+
+.hero h2{
+
+font-size:45px;
+
+margin-bottom:25px;
+
+font-weight:500;
+
+}
+
+
+.fecha{
+
+font-size:22px;
+
+margin-bottom:45px;
+
+}
+
+
+/*==========================
+        BOTÓN
+==========================*/
+
+#openInvitation{
+
+padding:18px 50px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-size:18px;
+
+font-weight:600;
+
+background:white;
+
+color:#3E8ED0;
+
+transition:.45s;
+
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+}
+
+
+#openInvitation:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+background:#dff5ff;
+
+}
+
+
+/*==========================
+    ANIMACIÓN FLOTAR
+==========================*/
+
+.glass{
+
+animation:flotar 5s ease-in-out infinite;
+
+}
+
+
+@keyframes flotar{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+
+/*==========================
+        MAIN
+==========================*/
+
+main{
+
+width:100%;
+
+padding:100px 25px;
+
+}
+/*=========================================================
+                PARTE 2.2
+      SECCIONES • TARJETAS • BOTONES
+=========================================================*/
+
+
+/*==========================
+      SECCIONES GENERALES
+==========================*/
+
+.section{
+
+    width:100%;
+    max-width:1100px;
+
+    margin:90px auto;
+
+    text-align:center;
+
+    position:relative;
+
+    padding:40px 20px;
+
+}
+
+
+.section h2{
+
+    font-size:55px;
+
+    color:#ffffff;
+
+    margin-bottom:25px;
+
+    text-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+
+.section h3{
+
+    font-size:34px;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+}
+
+
+.section p{
+
+    max-width:750px;
+
+    margin:auto;
+
+    font-size:18px;
+
+    color:#ffffff;
+
+}
+
+
+/*==========================
+     SEPARADOR DECORATIVO
+==========================*/
+
+.section h2::after{
+
+    content:"";
+
+    display:block;
+
+    width:120px;
+
+    height:4px;
+
+    margin:20px auto;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+        to right,
+        transparent,
+        white,
+        transparent
+    );
+
+}
+
+
+/*==========================
+      TARJETA CRISTAL
+==========================*/
+
+.glass-card{
+
+    width:100%;
+
+    max-width:700px;
+
+    margin:35px auto;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.16);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:
+
+    0 20px 45px rgba(0,0,0,.15),
+
+    inset 0 0 20px rgba(255,255,255,.15);
+
+    transition:.45s;
+
+}
+
+
+.glass-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+    0 30px 55px rgba(0,0,0,.22);
+
+}
+
+
+.glass-card span{
+
+    display:block;
+
+    font-size:45px;
+
+    font-family:'Great Vibes',cursive;
+
+    margin:15px 0;
+
+}
+
+
+/*==========================
+      ICONOS
+==========================*/
+
+.icon{
+
+    font-size:70px;
+
+    margin:20px 0;
+
+    color:white;
+
+    text-shadow:
+
+    0 0 20px rgba(255,255,255,.6);
+
+}
+
+
+/*==========================
+          BOTONES
+==========================*/
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    margin-top:30px;
+
+    padding:16px 40px;
+
+    border-radius:50px;
+
+    background:rgba(255,255,255,.18);
+
+    border:1px solid rgba(255,255,255,.30);
+
+    backdrop-filter:blur(15px);
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.40s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+
+.btn:hover{
+
+    transform:translateY(-6px);
+
+    background:white;
+
+    color:#3E8ED0;
+
+}
+
+
+/*==========================
+      BOTÓN WHATSAPP
+==========================*/
+
+.whatsapp{
+
+    background:linear-gradient(
+        135deg,
+        #25D366,
+        #1db954
+    );
+
+    border:none;
+
+}
+
+
+.whatsapp:hover{
+
+    color:#25D366;
+
+    background:white;
+
+}
+
+
+/*==========================
+     CUENTA REGRESIVA
+==========================*/
+
+.countdown{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    max-width:900px;
+
+    margin:50px auto;
+
+}
+
+
+.countdown div{
+
+    padding:35px 20px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+    transition:.40s;
+
+}
+
+
+.countdown div:hover{
+
+    transform:translateY(-10px) scale(1.05);
+
+}
+
+
+.countdown span{
+
+    display:block;
+
+    font-size:58px;
+
+    font-weight:bold;
+
+    margin-bottom:10px;
+
+}
+
+
+.countdown p{
+
+    font-size:20px;
+
+}
+
+
+/*==========================
+        REVEAL
+==========================*/
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(90px);
+
+    transition:1s;
+
+}
+
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+/*==========================
+       SECCIÓN FINAL
+==========================*/
+
+.final{
+
+    padding-bottom:120px;
+
+}
+
+
+.final h2{
+
+    font-size:70px;
+
+}
+
+
+.final p{
+
+    font-size:22px;
+
+}
+
+
+/*==========================
+       BOTÓN SUBIR
+==========================*/
+
+#topBtn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:white;
+
+    color:#3E8ED0;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    display:none;
+
+    z-index:999;
+
+    transition:.40s;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.20);
+
+}
+
+
+#topBtn:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+/*==========================
+     BARRA DE PROGRESO
+==========================*/
+
+#progressBar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:0;
+
+    height:6px;
+
+    background:linear-gradient(
+        to right,
+        white,
+        #6CB8F6
+    );
+
+    z-index:99999;
+
+}
+
+
+/*==========================
+     BOTÓN MÚSICA
+==========================*/
+
+#musicBtn{
+
+    position:fixed;
+
+    left:25px;
+
+    bottom:25px;
+
+    width:65px;
+
+    height:65px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    font-size:24px;
+
+    color:white;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    z-index:999;
+
+    transition:.40s;
+
+}
+
+
+#musicBtn:hover{
+
+    transform:rotate(20deg) scale(1.1);
+
+}
+/*=========================================================
+                PARTE 2.3A
+     FLORES • MARIPOSAS • PARTÍCULAS • DESTELLOS
+=========================================================*/
+
+
+/*==========================
+      FLORES DECORATIVAS
+==========================*/
+
+.flor{
+
+    position:fixed;
+
+    z-index:2;
+
+    opacity:.90;
+
+    pointer-events:none;
+
+    filter:drop-shadow(0 10px 25px rgba(255,255,255,.45));
+
+    animation:floatFlower 8s ease-in-out infinite;
+
+}
+
+.flor1{
+
+    width:240px;
+
+    top:0;
+
+    left:0;
+
+}
+
+.flor2{
+
+    width:240px;
+
+    top:0;
+
+    right:0;
+
+    transform:scaleX(-1);
+
+}
+
+.flor3{
+
+    width:260px;
+
+    bottom:0;
+
+    left:0;
+
+    transform:rotate(180deg);
+
+}
+
+.flor4{
+
+    width:260px;
+
+    bottom:0;
+
+    right:0;
+
+    transform:rotate(180deg) scaleX(-1);
+
+}
+
+
+@keyframes floatFlower{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+
+/*==========================
+       PARTÍCULAS
+==========================*/
+
+#particles{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:1;
+
+}
+
+.particle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.55);
+
+    animation:particleUp linear infinite;
+
+}
+
+
+@keyframes particleUp{
+
+    from{
+
+        transform:translateY(110vh);
+
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:1;
+
+    }
+
+    80%{
+
+        opacity:.9;
+
+    }
+
+    to{
+
+        transform:translateY(-20vh);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/*==========================
+        DESTELLOS
+==========================*/
+
+#sparkles{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:2;
+
+}
+
+.sparkle{
+
+    position:absolute;
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    background:white;
+
+    box-shadow:
+
+    0 0 8px white,
+
+    0 0 18px white,
+
+    0 0 28px white;
+
+    animation:twinkle 2.5s infinite;
+
+}
+
+
+@keyframes twinkle{
+
+    0%{
+
+        opacity:0;
+
+        transform:scale(.2);
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(1.4);
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        transform:scale(.2);
+
+    }
+
+}
+
+
+/*==========================
+       MARIPOSAS
+==========================*/
+
+#butterflies{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:5;
+
+}
+
+.butterfly{
+
+    position:absolute;
+
+    width:100px;
+
+    height:100px;
+
+    background-size:contain;
+
+    background-repeat:no-repeat;
+
+    background-position:center;
+
+    opacity:.9;
+
+    animation:flyButterfly linear infinite;
+
+}
+
+
+@keyframes flyButterfly{
+
+    0%{
+
+        transform:
+
+        translate(-120px,90vh)
+
+        rotate(0deg)
+
+        scale(.8);
+
+    }
+
+    25%{
+
+        transform:
+
+        translate(30vw,65vh)
+
+        rotate(15deg)
+
+        scale(1);
+
+    }
+
+    50%{
+
+        transform:
+
+        translate(60vw,45vh)
+
+        rotate(-12deg)
+
+        scale(.95);
+
+    }
+
+    75%{
+
+        transform:
+
+        translate(85vw,25vh)
+
+        rotate(10deg)
+
+        scale(1.05);
+
+    }
+
+    100%{
+
+        transform:
+
+        translate(110vw,-20vh)
+
+        rotate(0deg)
+
+        scale(.8);
+
+    }
+
+}
+
+
+/*==========================
+      EFECTO BRILLO
+==========================*/
+
+.glass-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-150%;
+
+    left:-45%;
+
+    width:60%;
+
+    height:400%;
+
+    background:rgba(255,255,255,.18);
+
+    transform:rotate(25deg);
+
+    animation:cardShine 7s infinite;
+
+}
+
+@keyframes cardShine{
+
+    from{
+
+        left:-70%;
+
+    }
+
+    to{
+
+        left:180%;
+
+    }
+
+}
+
+
+/*==========================
+    HOVER DE TARJETAS
+==========================*/
+
+.glass-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.glass-card:hover{
+
+    transform:
+
+    translateY(-10px)
+
+    scale(1.02);
+
+}
+
+
+/*==========================
+      SOMBRAS PREMIUM
+==========================*/
+
+.glass,
+.glass-card{
+
+    box-shadow:
+
+    0 20px 45px rgba(0,0,0,.18),
+
+    0 0 35px rgba(255,255,255,.12),
+
+    inset 0 0 18px rgba(255,255,255,.12);
+
+}
+
+
+/*==========================
+      EFECTO BOTONES
+==========================*/
+
+.btn,
+#openInvitation{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.btn::before,
+#openInvitation::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:100%;
+
+    height:100%;
+
+    background:linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.45),
+
+        transparent
+
+    );
+
+    transition:.8s;
+
+}
+
+.btn:hover::before,
+#openInvitation:hover::before{
+
+    left:120%;
+
+}
+
+
+/*==========================
+     SUAVIDAD GENERAL
+==========================*/
+
+section,
+.glass,
+.glass-card{
+
+    transition:
+
+    transform .5s,
+
+    box-shadow .5s,
+
+    opacity .5s;
+
+}
+/*=========================================================
+                PARTE 2.3B
+        RESPONSIVE + ANIMACIONES FINALES
+=========================================================*/
+
+
+/*==========================
+      HOVER SECCIONES
+==========================*/
+
+.section{
+
+    transition:.5s;
+
+}
+
+.section:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+/*==========================
+      HERO DECORACIÓN
+==========================*/
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.12);
+
+    filter:blur(80px);
+
+    top:-150px;
+
+    left:-150px;
+
+    animation:moveLight1 10s infinite alternate;
+
+}
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:350px;
+
+    height:350px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.15);
+
+    filter:blur(70px);
+
+    bottom:-120px;
+
+    right:-120px;
+
+    animation:moveLight2 8s infinite alternate;
+
+}
+
+@keyframes moveLight1{
+
+    from{
+
+        transform:translate(0,0);
+
+    }
+
+    to{
+
+        transform:translate(100px,60px);
+
+    }
+
+}
+
+@keyframes moveLight2{
+
+    from{
+
+        transform:translate(0,0);
+
+    }
+
+    to{
+
+        transform:translate(-90px,-60px);
+
+    }
+
+}
+
+
+/*==========================
+      TEXTO SELECCIONADO
+==========================*/
+
+::selection{
+
+    background:white;
+
+    color:#3E8ED0;
+
+}
+
+
+/*==========================
+      IMÁGENES
+==========================*/
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+
+/*==========================
+      RESPONSIVE TABLET
+==========================*/
+
+@media(max-width:992px){
+
+.hero h1{
+
+    font-size:75px;
+
+}
+
+.hero h2{
+
+    font-size:36px;
+
+}
+
+.section h2{
+
+    font-size:42px;
+
+}
+
+.countdown{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.glass{
+
+    padding:45px;
+
+}
+
+}
+
+
+/*==========================
+      RESPONSIVE CELULAR
+==========================*/
+
+@media(max-width:768px){
+
+.hero{
+
+    padding:20px;
+
+}
+
+.hero h1{
+
+    font-size:58px;
+
+}
+
+.hero h2{
+
+    font-size:28px;
+
+}
+
+.subtitle{
+
+    font-size:16px;
+
+    letter-spacing:3px;
+
+}
+
+.fecha{
+
+    font-size:18px;
+
+}
+
+.glass{
+
+    padding:35px 25px;
+
+    border-radius:25px;
+
+}
+
+.section{
+
+    margin:60px auto;
+
+}
+
+.section h2{
+
+    font-size:36px;
+
+}
+
+.section h3{
+
+    font-size:28px;
+
+}
+
+.section p{
+
+    font-size:16px;
+
+}
+
+.countdown{
+
+    gap:15px;
+
+}
+
+.countdown div{
+
+    padding:25px 10px;
+
+}
+
+.countdown span{
+
+    font-size:42px;
+
+}
+
+.countdown p{
+
+    font-size:17px;
+
+}
+
+.flor1,
+.flor2{
+
+    width:140px;
+
+}
+
+.flor3,
+.flor4{
+
+    width:160px;
+
+}
+
+.icon{
+
+    font-size:50px;
+
+}
+
+.btn{
+
+    width:100%;
+
+    max-width:320px;
+
+}
+
+#musicBtn{
+
+    width:58px;
+
+    height:58px;
+
+    left:15px;
+
+    bottom:15px;
+
+}
+
+#topBtn{
+
+    width:55px;
+
+    height:55px;
+
+    right:15px;
+
+    bottom:15px;
+
+}
+
+}
+
+
+/*==========================
+      CELULARES PEQUEÑOS
+==========================*/
+
+@media(max-width:480px){
+
+.hero h1{
+
+    font-size:46px;
+
+}
+
+.hero h2{
+
+    font-size:23px;
+
+}
+
+.section h2{
+
+    font-size:30px;
+
+}
+
+.glass-card{
+
+    padding:25px;
+
+}
+
+.countdown{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+#contenido{
+    display:none;
+}
+/*==============================
+        ÚLTIMOS DETALLES
+===============================*/
+
+.hero{
+
+    transition:1.2s ease;
+
+}
+
+.section{
+
+    animation:fadeSection .8s ease;
+
+}
+
+@keyframes fadeSection{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+.glass{
+
+    border:1px solid rgba(255,255,255,.45);
+
+}
+
+.glass:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.glass-card{
+
+    border:1px solid rgba(255,255,255,.40);
+
+}
+
+.glass-card h3{
+
+    color:white;
+
+}
+
+.btn{
+
+    letter-spacing:1px;
+
+}
+
+.btn i{
+
+    margin-right:8px;
+
+}
+
+.hero h1{
+
+    text-shadow:
+
+    0 0 10px rgba(255,255,255,.8),
+
+    0 0 20px rgba(255,255,255,.5),
+
+    0 0 40px rgba(255,255,255,.2);
+
+}
+
+.countdown span{
+
+    text-shadow:
+
+    0 0 12px rgba(255,255,255,.4);
+
+}
+
+.section{
+
+    scroll-margin-top:80px;
+
+}
+
+
+/*==========================
+      FIN CSS
+==========================*/
